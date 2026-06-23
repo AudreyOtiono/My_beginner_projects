@@ -1,0 +1,68 @@
+
+Greetings this is Audrey's Algorithm for her habit tracker
+1. User interaction:
+a. the program greets the user and displays a welcome message:
+   + print("Welcome to Audrey's habit tracker 1.0")
+
+
+b. the tracker displays a prompt to the user
+  + it takes in a prompt of what habit the user would like to be tracked, e.g:
+
+  + then it asks a follow-up question if that is all the user wants to add as habit if yes then stop collecting input
+  if no, then it reruns the loop to take in more input so:
+
+  habit_container = []
+  wants_habit = True
+  while wants_habit:
+      habit_input = input("Hello, please type in the habit you would like me to keep track of: ").title()
+      habit_container.append(habit_journal)
+      add_habit = input("Would like to add another habit?: type 'y' or 'n': ").title()
+      if add_habit == "N":
+          wants_habit = False
+     elif add_habit != "Y" and add_habit != 'N':
+         print("Command inputted does not exist, please try again.")
+  + for each habit added into the system it needs to be stored somewhere be it a list or a file
+
+
+
+2. The program officially starts operating the next day.
+a. I need to figure out how date and timw work to set it to the next day
++. I need to figure out a way to access the date for today or a day
++. then increment or change it to the next day
+
+3. Daily check-ins:
+a. each time the program runs, it asks: "Did you do habit x today"
+b. if the user says y, the streak increments.
+c. if they say n, the streak resets to 0
+   daily_input = 0
+   for habit in habit_input:
+       daily_input = input("Did you do the habit{habit_input} today? Type 'y' or 'n': ")
+       if daily_input == 'y':
+          the streak increments
+       elif daily_input == 'n':
+          the score resets
+
+
+d. if they don't run the code then it automatically resets the streak to 0
+e. the check-ins should only work once per day even if they run it twice
+
+4. Date-based logic:
+a. The program must detect whether today's date is different from the last time the program was run
+b. Only if the date is new should today's check-ins run.
+
+5. Missed day logic:
+a. if they don't run the code then it automatically resets the stre ak to 0
+
+6. Progress storage:
+a. A container (file or list) to store daily results
+b. Streaks saved and updated
+c. Highest streak recorded permanently
+d. Ability to display progress later (like a grid or pretty Table)
+
+
+it should display a welcome message
+it should take input of the habbits the user wants
+it should store the habits into a container be it a list or file
+it needs to add date
+it needs to add steak
+it ne

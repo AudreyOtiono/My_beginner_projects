@@ -1,0 +1,10 @@
+1. Create an interface- a window
+
+2. add buttons in a grid format
+
+2.1 configure the window with the problems i have now:
+  a. adjust the window height and width to contain all the widgets
+  b. adjust the button's sizes that is the height and width for each button
+  c. figure out how to expand widgets without expanding space between buttons using the grid method
+
+3. How can I get all the buttons in the calculator to work or display in the interface
